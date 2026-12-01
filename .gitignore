@@ -1,1 +1,5 @@
 ignore/Track A project description.pdf
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

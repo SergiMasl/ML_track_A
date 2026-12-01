@@ -1,7 +1,13 @@
-jupyterlab>=4
-numpy>=1.26
-pandas>=2.0
-matplotlib>=3.8
-seaborn>=0.13
-scikit-learn>=1.4
-nbconvert>=7
+# Exact versions used to produce the submitted results (Python 3.9.6, macOS).
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+seaborn==0.13.2
+# Notebook execution
+jupyterlab==4.5.11
+ipykernel==6.31.0
+nbformat==5.10.4
+nbclient==0.10.2
+nbconvert==7.17.2
